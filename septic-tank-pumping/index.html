@@ -132,6 +132,20 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 <style id="native-body-dispatch-spacing">
 main [data-body-dispatch-native], body [data-body-dispatch-native] { margin-block: clamp(1.1rem, 2.4vw, 1.8rem); }
 </style>
+<style id="early-dispatch-local-spacing">
+[data-dispatch-tighten] { box-sizing:border-box; max-inline-size:100%; margin-block:clamp(1rem,1.65vw,1.4rem) !important; }
+[data-dispatch-attach] { margin-block-end:0 !important; }
+.content-main > [data-dispatch-tighten], .main-col > [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-accept] { padding-block-end:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-receive] { padding-block-start:clamp(.85rem,1.2vw,1.05rem) !important; }
+[data-dispatch-solo] [data-dispatch-tighten] { margin-block:0 !important; }
+[data-dispatch-solo] + [data-dispatch-join="start"] { padding-block-start:clamp(1rem,1.6vw,1.35rem) !important; }
+[data-dispatch-edge="end"] { margin-block-end:0 !important; }
+[data-dispatch-edge="start"] { margin-block-start:0 !important; }
+[data-dispatch-join="end"] { padding-block-end:clamp(.25rem,.7vw,.55rem) !important; margin-block-end:0 !important; }
+[data-dispatch-join="start"] { padding-block-start:clamp(.25rem,.7vw,.55rem) !important; margin-block-start:0 !important; }
+[data-dispatch-solo] { padding-block:0 !important; margin-block:0 !important; }
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -194,7 +208,7 @@ main [data-body-dispatch-native], body [data-body-dispatch-native] { margin-bloc
 </section>
 <section class="sec"><div class="wrap twocol">
 <article>
-<section class="section">
+<section class="section" data-dispatch-join="end">
 <div class="inner">
 <div class="section-head">
 <span class="label">Who this is for</span>
@@ -206,8 +220,8 @@ main [data-body-dispatch-native], body [data-body-dispatch-native] { margin-bloc
 </div>
 </div>
 </section>
-<section class="section cta-strip"><div class="inner"><div class="inline-cta" data-body-dispatch-native="true"><p><strong>Need a plumber now?</strong> Our line is open 24/7, including nights, weekends, and holidays.</p><a class="btn" href="tel:+17147508637">Call (714) 750-8637</a></div></div></section>
-<section class="section">
+<section class="section cta-strip" data-dispatch-solo><div class="inner"><div class="inline-cta" data-body-dispatch-native="true" data-dispatch-tighten><p><strong>Need a plumber now?</strong> Our line is open 24/7, including nights, weekends, and holidays.</p><a class="btn" href="tel:+17147508637">Call (714) 750-8637</a></div></div></section>
+<section class="section" data-dispatch-join="start">
 <div class="inner">
 <div class="section-head"><span class="label">Why it matters</span><h2>What Happens If a Septic Tank Isn't Pumped</h2></div>
 <div class="callout-card">
